@@ -1,5 +1,5 @@
 /**
- * 轻记 —— 一个纯前端的备忘录
+ * Wine Bruce —— 一个纯前端的备忘录
  * 数据保存在浏览器 localStorage 里，刷新或关闭页面都不会丢。
  */
 
@@ -402,7 +402,7 @@ function seedIfFirstVisit() {
     const now = Date.now();
     notes = [{
       id: uid(),
-      title: '欢迎使用轻记',
+      title: '欢迎使用 Wine Bruce',
       content: '试着点一下卡片标题可以编辑。\n右上角的小图钉能把备忘置顶，左边圆圈用来标记完成。\n这条示例看完可以直接删掉。',
       tags: ['示例'],
       pinned: true,
