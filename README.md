@@ -2,6 +2,12 @@
 
 > **作者：Bai 202384014093**
 
+## 🚀 在线预览（点这里直接打开网页）
+
+👉 **[点击查看在线网页](https://sleepggod.github.io/Senior-Capstone-Project/)**
+
+---
+
 一个精致、功能完整的网页版待办清单（Todo List），纯前端实现，**双击 `index.html` 即可使用，无需服务器**。
 
 ## ✨ 功能特性
